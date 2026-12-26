@@ -1,6 +1,10 @@
 # R6-DMA-  join discord server for help
 R6 DMA esp aim radar skeleton 
 
+Discord server 
+https://discord.gg/qkwMKfWYen
+
+
 ✨ Features
 Visuals
 
@@ -40,4 +44,4 @@ EXE
 https://www.unknowncheats.me/forum/d...=file&id=60829
 R6 assets
 https://www.unknowncheats.me/forum/d...=file&id=60805
-https://discord.gg/qkwMKfWYen
+
