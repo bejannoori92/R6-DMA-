@@ -40,3 +40,4 @@ EXE
 https://www.unknowncheats.me/forum/d...=file&id=60829
 R6 assets
 https://www.unknowncheats.me/forum/d...=file&id=60805
+https://discord.gg/qkwMKfWYen
